@@ -33768,6 +33768,7 @@ goto *rmenu_button_reconfigure_new
 
 	mov %load_for_title,0
 	mov %r_side,0
+	mov %r_display_side,0
 	mov %r_u_tea_flg,0
 
 	gosub *bt_ep2_def
@@ -33811,6 +33812,7 @@ goto *rmenu_button_reconfigure_new
 		
 	mov %load_for_title,0
 	mov %r_side,1
+	mov %r_display_side,1
 	;mov %r_u_tea_flg,0
 
 	for %tmp = 1 to char_max_ep2_2
@@ -33842,6 +33844,7 @@ goto *rmenu_button_reconfigure_new
 
 	mov %load_for_title,0
 	mov %r_side,0
+	mov %r_display_side,0
 	mov %r_u_tea_flg,0
 
 	for %tmp = 1 to char_max_ep3
@@ -33881,6 +33884,7 @@ goto *rmenu_button_reconfigure_new
 
 	mov %load_for_title,0
 	mov %r_side,1
+	mov %r_display_side,1
 	mov %r_u_tea_flg,0
 
 	for %tmp = 1 to char_max_ep3_2
