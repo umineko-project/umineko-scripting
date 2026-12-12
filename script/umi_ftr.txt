@@ -27138,7 +27138,10 @@ return
 	align_message_l 2
 	seplay 9,1062,100
 	print 23
-	wait 7000
+	;Until clicked, or seven seconds at most.
+	btntime 7000
+	btnwait2 %msg_b1
+	btntime 0
 	_csp 2
 	_csp 4
 	if %did_loghint = 0 mov %did_loghint,1
@@ -38312,7 +38315,10 @@ return
 	align_message_l 2
 	seplay 9,1062,100
 	print 23
-	wait 7000
+	;Until clicked, or seven seconds at most.
+	btntime 7000
+	btnwait2 %msg_b1
+	btntime 0
 	_csp 2
 	_csp 4
 return
