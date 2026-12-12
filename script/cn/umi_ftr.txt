@@ -33108,7 +33108,8 @@ return
 	if $Free3 == "ru" mov $Free3,"Русская" mov %game_language,1
 	if $Free3 == "pt" mov $Free3,"Português" mov %game_language,2
 	if $Free3 == "cn" mov $Free3,"Chinese Simp." mov %game_language,3
-	if $Free3 == "cht" mov $Free3,"Chinese Simp." mov %game_language,4
+	if $Free3 == "cht" mov $Free3,"Chinese Trad." mov %game_language,4
+	if $Free3 == "wh" mov $Free3,"Witch-Hunt"
 	lsp 273,":s;#FFFFFF`{p:8:{w:370:}{a:c:}{fit}" + $Free3 + "}",1265,%y-12
 
 	lsp 269,":a/2,0,3;graphics\menu_en\config\config_left.png",1210,%y
@@ -33164,8 +33165,8 @@ return
 if %game_language != 1 jumpf
 	notif %interface_kb_dual = 0 lsp 270,":s;#C7C7C7#FFFFFF`{p:8:Мышь}",1140,%y+300
 	if %interface_kb_dual = 0 lsp 270,":s;#FFFFFF`{p:8:Мышь}",1140,%y+300 : vsp 100,0
-	notif %interface_kb_dual = 1 lsp 271,":s;#C7C7C7#FFFFFF`{p:8:Gamepad}",1377,%y+300
-	if %interface_kb_dual = 1 lsp 271,":s;#FFFFFF`{p:8:Gamepad}",1377,%y+300
+	notif %interface_kb_dual = 1 lsp 271,":s;#C7C7C7#FFFFFF`{p:8:Геймпад}",1377,%y+300
+	if %interface_kb_dual = 1 lsp 271,":s;#FFFFFF`{p:8:Геймпад}",1377,%y+300
 ~
 if %game_language != 0 jumpf
 	notif %interface_kb_dual = 0 lsp 270,":s;#C7C7C7#FFFFFF`{p:8:KB+Mouse}",1010,%y+300
@@ -33182,14 +33183,14 @@ if %game_language != 2 jumpf
 if %game_language != 3 jumpf
 	notif %interface_kb_dual = 0 lsp 270,":s;#C7C7C7#FFFFFF`{p:8:键盘鼠标}",1010,%y+300
 	if %interface_kb_dual = 0 lsp 270,":s;#FFFFFF`{p:8:键盘鼠标}",1010,%y+300 : vsp 100,0
-	notif %interface_kb_dual = 1 lsp 271,":s;#C7C7C7#FFFFFF`{p:8:Gamepad}",1377,%y+300
-	if %interface_kb_dual = 1 lsp 271,":s;#FFFFFF`{p:8:Gamepad}",1377,%y+300
+	notif %interface_kb_dual = 1 lsp 271,":s;#C7C7C7#FFFFFF`{p:8:手柄}",1377,%y+300
+	if %interface_kb_dual = 1 lsp 271,":s;#FFFFFF`{p:8:手柄}",1377,%y+300
 ~
 if %game_language != 4 jumpf
 	notif %interface_kb_dual = 0 lsp 270,":s;#C7C7C7#FFFFFF`{p:8:鍵盤滑鼠}",1010,%y+300
 	if %interface_kb_dual = 0 lsp 270,":s;#FFFFFF`{p:8:鍵盤滑鼠}",1010,%y+300 : vsp 100,0
-	notif %interface_kb_dual = 1 lsp 271,":s;#C7C7C7#FFFFFF`{p:8:Gamepad}",1377,%y+300
-	if %interface_kb_dual = 1 lsp 271,":s;#FFFFFF`{p:8:Gamepad}",1377,%y+300
+	notif %interface_kb_dual = 1 lsp 271,":s;#C7C7C7#FFFFFF`{p:8:手把}",1377,%y+300
+	if %interface_kb_dual = 1 lsp 271,":s;#FFFFFF`{p:8:手把}",1377,%y+300
 ~
 	;Right-align the two choices with the other values, by their rendered widths.
 	getspsize 271,%msg_tmp_w,%msg_tmp_h
