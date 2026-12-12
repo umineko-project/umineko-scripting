@@ -28978,7 +28978,15 @@ return
 	lsp 2,reset_hint_text,0,0
 	lsp 3,action_yes,0,0
 	lsp 4,action_no,0,0
-	align_message_l 2,3,4
+	;Centre the text, with Yes and No a line below it and well apart.
+	getspsize 2,%msg_tmp_w,%msg_tmp_h
+	getspsize 3,%msg_tmp_w2,%msg_tmp_h2
+	mov %msg_x,1920-%msg_tmp_w : div %msg_x,2
+	mov %msg_y,1080-%msg_tmp_h-%msg_tmp_h2-30 : div %msg_y,2
+	amsp 2,%msg_x,%msg_y
+	add %msg_y,%msg_tmp_h+30
+	amsp 3,%msg_x,%msg_y
+	amsp 4,%msg_x+%msg_tmp_w2+120,%msg_y
 	
 	btndef ""
 
