@@ -16589,11 +16589,11 @@ return
 	wait 100
 
 	;Shift on the Tea Party button.
-	resettimer
-	msp t_btn_tea_lsp,0,-32,-100 : print 1 : waittimer 50
-	msp t_btn_tea_lsp,0,-32,0 : print 1 : waittimer 100
-	msp t_btn_tea_lsp,0,-32,0 : print 1 : waittimer 150
-	msp t_btn_tea_lsp,0,-32,100 :print 1	
+	spt ypos,t_btn_tea_lsp,-128,150
+	spt alpha,t_btn_tea_lsp,-100,50
+	spt alpha,t_btn_tea_lsp,100,100
+	sptwait ypos,t_btn_tea_lsp
+	print 1
 	seplay 9,1001,100
 
 	*tea_sub_menu_100
@@ -16651,11 +16651,11 @@ goto *tea_sub_menu_btn_100_loop
 
 	wait 100
 
-	resettimer
-	msp t_btn_tea_lsp,0,-32,-100 : print 1 : waittimer 50
-	msp t_btn_tea_lsp,0,-32,0 : print 1 : waittimer 100
-	msp t_btn_tea_lsp,0,-32,0 : print 1 : waittimer 150
-	msp t_btn_tea_lsp,0,-32,100 :print 1
+	spt ypos,t_btn_tea_lsp,-128,150
+	spt alpha,t_btn_tea_lsp,-100,50
+	spt alpha,t_btn_tea_lsp,100,100
+	sptwait ypos,t_btn_tea_lsp
+	print 1
 	seplay 9,1001,100
 
 	*tea_sub_menu_100_chiru
@@ -16722,13 +16722,11 @@ goto *tea_sub_menu_btn_100_loop_chiru
 	wait 100
 
 	;Shift on the Tea Party button.
-	resettimer
-	msp t_btn_ura_tea_lsp,0,-32,-100 : print 1 : waittimer 50
-	msp t_btn_ura_tea_lsp,0,-32,0 : print 1 : waittimer 100
-	msp t_btn_ura_tea_lsp,0,-32,0 : print 1 : waittimer 150
-	msp t_btn_ura_tea_lsp,0,-32,0 : print 1 : waittimer 200
-	msp t_btn_ura_tea_lsp,0,-32,50 : print 1 : waittimer 250
-	msp t_btn_ura_tea_lsp,0,-32,50 :print 1	
+	spt ypos,t_btn_ura_tea_lsp,-192,250
+	spt alpha,t_btn_ura_tea_lsp,-100,50
+	spt alpha,t_btn_ura_tea_lsp,100,200
+	sptwait ypos,t_btn_ura_tea_lsp
+	print 1
 	seplay 9,1001,100
 
 	*ura_tea_sub_menu_100
@@ -16791,13 +16789,11 @@ goto *ura_tea_sub_menu_btn_100_loop
 	wait 100
 
 	;Shift on the Tea Party button.
-	resettimer
-	msp t_btn_ura_tea_lsp,0,-32,-100 : print 1 : waittimer 50
-	msp t_btn_ura_tea_lsp,0,-32,0 : print 1 : waittimer 100
-	msp t_btn_ura_tea_lsp,0,-32,0 : print 1 : waittimer 150
-	msp t_btn_ura_tea_lsp,0,-32,0 : print 1 : waittimer 200
-	msp t_btn_ura_tea_lsp,0,-32,50 : print 1 : waittimer 250
-	msp t_btn_ura_tea_lsp,0,-32,50 :print 1	
+	spt ypos,t_btn_ura_tea_lsp,-192,250
+	spt alpha,t_btn_ura_tea_lsp,-100,50
+	spt alpha,t_btn_ura_tea_lsp,100,200
+	sptwait ypos,t_btn_ura_tea_lsp
+	print 1
 	seplay 9,1001,100
 
 	*ura_tea_sub_menu_100_chiru
@@ -16858,17 +16854,11 @@ goto *ura_tea_sub_menu_btn_100_loop_chiru
 	wait 100
 
 	;Shift on the Tips button.
-	resettimer
-	msp t_btn_tips_lsp,0,-32,-100 : print 1 : waittimer 50
-	msp t_btn_tips_lsp,0,-32,0 : print 1 : waittimer 100
-	msp t_btn_tips_lsp,0,-32,0 : print 1 : waittimer 150
-	msp t_btn_tips_lsp,0,-32,0 : print 1 : waittimer 200
-	msp t_btn_tips_lsp,0,-32,0 : print 1 : waittimer 250
-	msp t_btn_tips_lsp,0,-32,0 : print 1 : waittimer 300
-	msp t_btn_tips_lsp,0,-32,0 : print 1 : waittimer 300
-	msp t_btn_tips_lsp,0,-32,0 : print 1 : waittimer 300
-	msp t_btn_tips_lsp,0,-32,50 : print 1 : waittimer 350
-	msp t_btn_tips_lsp,0,-32,50 :print 1		
+	spt ypos,t_btn_tips_lsp,-320,350
+	spt alpha,t_btn_tips_lsp,-100,50
+	spt alpha,t_btn_tips_lsp,100,300
+	sptwait ypos,t_btn_tips_lsp
+	print 1
 	seplay 9,1001,100
 	
 	if %CHIRU_MODE = 1 goto *tips_sub_menu_100_chiru
@@ -16968,15 +16958,11 @@ goto *tips_sub_menu_btn_100_loop_chiru
 	wait 100
 
 	;Shift on the Tips button.
-	resettimer
-	msp t_chars_lsp,0,-32,-100 : print 1 : waittimer 50
-	msp t_chars_lsp,0,-32,0 : print 1 : waittimer 100
-	msp t_chars_lsp,0,-32,0 : print 1 : waittimer 150
-	msp t_chars_lsp,0,-32,0 : print 1 : waittimer 200
-	msp t_chars_lsp,0,-32,0 : print 1 : waittimer 250
-	msp t_chars_lsp,0,-32,0 : print 1 : waittimer 300
-	msp t_chars_lsp,0,-32,50 : print 1 : waittimer 350
-	msp t_chars_lsp,0,-32,50 :print 1		
+	spt ypos,t_chars_lsp,-256,350
+	spt alpha,t_chars_lsp,-100,50
+	spt alpha,t_chars_lsp,100,300
+	sptwait ypos,t_chars_lsp
+	print 1
 	seplay 9,1001,100
 	
 	if %CHIRU_MODE = 1 goto *char_sub_menu_100_chiru
