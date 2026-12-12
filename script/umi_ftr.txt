@@ -28865,7 +28865,7 @@ return
 	if $Free3 == "tr" mov $Free3,"Türkçe"
 	if $Free3 == "idn" mov $Free3,"Indonesia"
 	if $Free3 == "vi" mov $Free3,"Tiếng Việt"
-	lsp 268,":s;#FFFFFF`{p:8:{w:350:}{a:c:}{fit}" + $Free3 + "}",1280,226
+	lsp 268,":s;#FFFFFF`{p:8:{w:370:}{a:c:}{fit}" + $Free3 + "}",1265,214
 	lsp 380,":a/2,0,3;graphics\menu_en\config\config_left.png",1210,226
 	lsp 381,":a/2,0,3;graphics\menu_en\config\config_right.png",1640,226
 return
@@ -28883,10 +28883,10 @@ return
 return
 	
 *settings_op_ed_song_subtitles
-	if %op_ed_song_subtitles = 1 lsp 272,set_song_subtitles_no,1260+%mcoord_add,748 ;lsp 2 1455+%mcoord_add,745
-	if %op_ed_song_subtitles = 2 lsp 272,set_song_subtitles_trans,1260+%mcoord_add,748
-	if %op_ed_song_subtitles = 3 lsp 272,set_song_subtitles_rom,1260+%mcoord_add,748
-	if %op_ed_song_subtitles = 4 lsp 272,set_song_subtitles_both,1260+%mcoord_add,748
+	if %op_ed_song_subtitles = 1 lsp 272,set_song_subtitles_no,1265+%mcoord_add,747 ;lsp 2 1455+%mcoord_add,745
+	if %op_ed_song_subtitles = 2 lsp 272,set_song_subtitles_trans,1265+%mcoord_add,747
+	if %op_ed_song_subtitles = 3 lsp 272,set_song_subtitles_rom,1265+%mcoord_add,747
+	if %op_ed_song_subtitles = 4 lsp 272,set_song_subtitles_both,1265+%mcoord_add,747
 	lsp 276,":a/2,0,3;graphics\menu_en\config\config_left.png",1210+%mcoord_add,759
 	lsp 277,":a/2,0,3;graphics\menu_en\config\config_right.png",1640+%mcoord_add,759
 return
@@ -28901,10 +28901,10 @@ return
 return
 
 *settings_bgm_title_language
-	if %bgm_title_language = 1 lsp 278,set_bgm_title_language_en,1260,313
-	if %bgm_title_language = 2 lsp 278,set_bgm_title_language_tl,1260,313
-	if %bgm_title_language = 3 lsp 278,set_bgm_title_language_jp,1260,313
-	if %bgm_title_language = 4 lsp 278,set_bgm_title_language_rom,1260,313
+	if %bgm_title_language = 1 lsp 278,set_bgm_title_language_en,1265,313
+	if %bgm_title_language = 2 lsp 278,set_bgm_title_language_tl,1265,313
+	if %bgm_title_language = 3 lsp 278,set_bgm_title_language_jp,1265,313
+	if %bgm_title_language = 4 lsp 278,set_bgm_title_language_rom,1265,313
 	lsp 282,":a/2,0,3;graphics\menu_en\config\config_left.png",1210,325
 	lsp 283,":a/2,0,3;graphics\menu_en\config\config_right.png",1640,325
 return
@@ -28915,7 +28915,7 @@ return
 	if $Free7 == "GLES3" mov $Free7,"OpenGLES 3"
 	if $Free7 == "ANGLE2" mov $Free7,"ANGLE 2"
 	if $Free7 == "ANGLE3" mov $Free7,"ANGLE 3"
-	lsp 384,":s;#FFFFFF`{p:8:{w:375:}{a:c:}{fit}" + $Free7 + "}",1260,400
+	lsp 384,":s;#FFFFFF`{p:8:{w:370:}{a:c:}{fit}" + $Free7 + "}",1265,400
 	lsp 382,":a/2,0,3;graphics\menu_en\config\config_left.png",1210,412
 	lsp 383,":a/2,0,3;graphics\menu_en\config\config_right.png",1640,412
 return
@@ -28952,12 +28952,12 @@ return
 return
 
 *settings_window_size
-	if $window_size = "1280" lsp 299,":s;#FFFFFF`{p:8:{w:350:}{a:c:}{fit}1280x720}",1280,487 : jumpf
-	if $window_size = "1366" lsp 299,":s;#FFFFFF`{p:8:{w:350:}{a:c:}{fit}1366x768}",1280,487 : jumpf
-	if $window_size = "1440" lsp 299,":s;#FFFFFF`{p:8:{w:350:}{a:c:}{fit}1440х810}",1280,487 : jumpf
-	if $window_size = "1600" lsp 299,":s;#FFFFFF`{p:8:{w:350:}{a:c:}{fit}1600x900}",1280,487 : jumpf
-	if $window_size = "1920" lsp 299,":s;#FFFFFF`{p:8:{w:350:}{a:c:}{fit}1920x1080}",1280,487 : jumpf
-	if $window_size = "2560" lsp 299,":s;#FFFFFF`{p:8:{w:350:}{a:c:}{fit}2560x1440}",1280,487 : jumpf
+	if $window_size = "1280" lsp 299,":s;#FFFFFF`{p:8:{w:370:}{a:c:}{fit}1280x720}",1265,487 : jumpf
+	if $window_size = "1366" lsp 299,":s;#FFFFFF`{p:8:{w:370:}{a:c:}{fit}1366x768}",1265,487 : jumpf
+	if $window_size = "1440" lsp 299,":s;#FFFFFF`{p:8:{w:370:}{a:c:}{fit}1440х810}",1265,487 : jumpf
+	if $window_size = "1600" lsp 299,":s;#FFFFFF`{p:8:{w:370:}{a:c:}{fit}1600x900}",1265,487 : jumpf
+	if $window_size = "1920" lsp 299,":s;#FFFFFF`{p:8:{w:370:}{a:c:}{fit}1920x1080}",1265,487 : jumpf
+	if $window_size = "2560" lsp 299,":s;#FFFFFF`{p:8:{w:370:}{a:c:}{fit}2560x1440}",1265,487 : jumpf
 	lsp 299,set_window_size_custom,1280,487
 	~
 	lsp 297,":a/2,0,3;graphics\menu_en\config\config_left.png",1210,499
@@ -33131,7 +33131,7 @@ return
 	if $Free3 == "cn" mov $Free3,"Chinese Simp." mov %game_language,3
 	if $Free3 == "cht" mov $Free3,"Chinese Trad." mov %game_language,4
 	if $Free3 == "it" mov $Free3,"Italiano" mov %game_language,5
-	lsp 273,":s;#FFFFFF`{p:8:{w:350:}{a:c:}{fit}" + $Free3 + "}",1280,%y
+	lsp 273,":s;#FFFFFF`{p:8:{w:370:}{a:c:}{fit}" + $Free3 + "}",1265,%y-12
 
 	lsp 269,":a/2,0,3;graphics\menu_en\config\config_left.png",1210,%y
 	lsp 268,":a/2,0,3;graphics\menu_en\config\config_right.png",1640,%y
@@ -33250,19 +33250,19 @@ return
 
 
 *first_settings_window_size
-	if $window_size = "1280" lsp 299,":s;#FFFFFF`{p:8:{w:350:}{a:c:}{fit}1280x720}",1280,%y+100 : jumpf
-	if $window_size = "1366" lsp 299,":s;#FFFFFF`{p:8:{w:350:}{a:c:}{fit}1366x768}",1280,%y+100 : jumpf
-	if $window_size = "1440" lsp 299,":s;#FFFFFF`{p:8:{w:350:}{a:c:}{fit}1440х810}",1280,%y+100 : jumpf
-	if $window_size = "1600" lsp 299,":s;#FFFFFF`{p:8:{w:350:}{a:c:}{fit}1600x900}",1280,%y+100 : jumpf
-	if $window_size = "1920" lsp 299,":s;#FFFFFF`{p:8:{w:350:}{a:c:}{fit}1920x1080}",1280,%y+100 : jumpf
-	if $window_size = "2560" lsp 299,":s;#FFFFFF`{p:8:{w:350:}{a:c:}{fit}2560x1440}",1280,%y+100 : jumpf
-	if %game_language = 0 lsp 299,":s;#FFFFFF`{p:8:{w:350:}{a:c:}{fit}Custom}",1280,%y+100
-	if %game_language = 1 lsp 299,":s;#FFFFFF`{p:8:{w:350:}{a:c:}{fit}Пользовательский}",1280,%y+100
-	if %game_language = 2 lsp 299,":s;#FFFFFF`{p:8:{w:350:}{a:c:}{fit}Personalizada}",1280,%y+100
-	if %game_language = 3 lsp 299,":s;#FFFFFF`{p:8:{w:350:}{a:c:}{fit}自定义}",1280,%y+100
-	if %game_language = 4 lsp 299,":s;#FFFFFF`{p:8:{w:350:}{a:c:}{fit}自定義}",1280,%y+100
-	if %game_language = 5 lsp 299,":s;#FFFFFF`{p:8:{w:350:}{a:c:}{fit}Personalizzata}",1280,%y+100
-	if %game_language = 6 lsp 299,":s;#FFFFFF`{p:8:{w:350:}{a:c:}{fit}Özel}",1280,%y+100
+	if $window_size = "1280" lsp 299,":s;#FFFFFF`{p:8:{w:370:}{a:c:}{fit}1280x720}",1265,%y+100 : jumpf
+	if $window_size = "1366" lsp 299,":s;#FFFFFF`{p:8:{w:370:}{a:c:}{fit}1366x768}",1265,%y+100 : jumpf
+	if $window_size = "1440" lsp 299,":s;#FFFFFF`{p:8:{w:370:}{a:c:}{fit}1440х810}",1265,%y+100 : jumpf
+	if $window_size = "1600" lsp 299,":s;#FFFFFF`{p:8:{w:370:}{a:c:}{fit}1600x900}",1265,%y+100 : jumpf
+	if $window_size = "1920" lsp 299,":s;#FFFFFF`{p:8:{w:370:}{a:c:}{fit}1920x1080}",1265,%y+100 : jumpf
+	if $window_size = "2560" lsp 299,":s;#FFFFFF`{p:8:{w:370:}{a:c:}{fit}2560x1440}",1265,%y+100 : jumpf
+	if %game_language = 0 lsp 299,":s;#FFFFFF`{p:8:{w:370:}{a:c:}{fit}Custom}",1265,%y+100
+	if %game_language = 1 lsp 299,":s;#FFFFFF`{p:8:{w:370:}{a:c:}{fit}Пользовательский}",1265,%y+100
+	if %game_language = 2 lsp 299,":s;#FFFFFF`{p:8:{w:370:}{a:c:}{fit}Personalizada}",1265,%y+100
+	if %game_language = 3 lsp 299,":s;#FFFFFF`{p:8:{w:370:}{a:c:}{fit}自定义}",1265,%y+100
+	if %game_language = 4 lsp 299,":s;#FFFFFF`{p:8:{w:370:}{a:c:}{fit}自定義}",1265,%y+100
+	if %game_language = 5 lsp 299,":s;#FFFFFF`{p:8:{w:370:}{a:c:}{fit}Personalizzata}",1265,%y+100
+	if %game_language = 6 lsp 299,":s;#FFFFFF`{p:8:{w:370:}{a:c:}{fit}Özel}",1265,%y+100
 	~
 	lsp 297,":a/2,0,3;graphics\menu_en\config\config_left.png",1210,%y+112
 	lsp 298,":a/2,0,3;graphics\menu_en\config\config_right.png",1640,%y+112
