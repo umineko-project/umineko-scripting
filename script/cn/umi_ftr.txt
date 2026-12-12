@@ -33437,7 +33437,7 @@ goto *full_verify_locale_skip
 *full_verify_locale
 
 fileexist %Free1,"locale_game.hash",%Free2
-if %Free1 == 0 mov %last_locale_gamehash,0 : goto *full_verify_locale_skip
+if %Free1 == 0 mov %last_locale_gamehash,0 : mov $Free3,verification_end : goto *full_verify_locale_skip
 
 verify_files %Free1,"locale_game.hash",$Free1
 if %Free1 == 0 mov $Free2,verification_good : fileexist %Free3,"locale_game.hash",%last_locale_gamehash
