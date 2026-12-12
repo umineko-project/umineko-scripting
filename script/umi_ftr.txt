@@ -32927,9 +32927,9 @@ gosub *first_settings_ok
 
 if %game_language != 0 jumpf
 	lsp 300,":s;#FFFFFF`{p:10:——————}{p:9:{a:c: Initial Game Configuration }{p:10:——————}}",135,%y-100
-	lsp 301,":s;#FFFFFF`{p:8:Game language}",135,%y
-	lsp 302,":s;#FFFFFF`{p:8:Window size}",135,%y+100
-	lsp 303,":s;#FFFFFF`{p:8:Display mode}",135,%y+200
+	lsp 301,":s;#FFFFFF`{p:8:Game Language}",135,%y
+	lsp 302,":s;#FFFFFF`{p:8:Window Size}",135,%y+100
+	lsp 303,":s;#FFFFFF`{p:8:Display Mode}",135,%y+200
 	lsp 304,":s;#FFFFFF`{p:8:Interface}",135,%y+300
 ~
 
