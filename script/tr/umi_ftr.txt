@@ -28874,6 +28874,11 @@ return
 	if %interface_kb_dual = 0 lsp 270,set_interface_kb_mouse_on,settings_base_off3,748 : vsp 100,0
 	notif %interface_kb_dual = 1 lsp 271,set_interface_dualshock,settings_base_off4,748
 	if %interface_kb_dual = 1 lsp 271,set_interface_dualshock_on,settings_base_off4,748
+	;Right-align the two choices with the other values, by their rendered widths.
+	getspsize 271,%msg_tmp_w,%msg_tmp_h
+	amsp 271,1719-%msg_tmp_w,748
+	getspsize 270,%msg_tmp_w2,%msg_tmp_h2
+	amsp 270,1719-%msg_tmp_w-%msg_tmp_w2-30,748
 return
 	
 *settings_op_ed_song_subtitles
@@ -33199,45 +33204,50 @@ return
 if %game_language != 1 jumpf
 	notif %interface_kb_dual = 0 lsp 270,":s;#C7C7C7#FFFFFF`{p:8:Мышь}",1140,%y+300
 	if %interface_kb_dual = 0 lsp 270,":s;#FFFFFF`{p:8:Мышь}",1140,%y+300 : vsp 100,0
-	notif %interface_kb_dual = 1 lsp 271,":s;#C7C7C7#FFFFFF`{p:8:DualShock}",1377,%y+300
-	if %interface_kb_dual = 1 lsp 271,":s;#FFFFFF`{p:8:DualShock}",1377,%y+300
+	notif %interface_kb_dual = 1 lsp 271,":s;#C7C7C7#FFFFFF`{p:8:Gamepad}",1377,%y+300
+	if %interface_kb_dual = 1 lsp 271,":s;#FFFFFF`{p:8:Gamepad}",1377,%y+300
 ~
 if %game_language != 0 jumpf
 	notif %interface_kb_dual = 0 lsp 270,":s;#C7C7C7#FFFFFF`{p:8:KB+Mouse}",1010,%y+300
 	if %interface_kb_dual = 0 lsp 270,":s;#FFFFFF`{p:8:KB+Mouse}",1010,%y+300 : vsp 100,0
-	notif %interface_kb_dual = 1 lsp 271,":s;#C7C7C7#FFFFFF`{p:8:DualShock}",1377,%y+300
-	if %interface_kb_dual = 1 lsp 271,":s;#FFFFFF`{p:8:DualShock}",1377,%y+300
+	notif %interface_kb_dual = 1 lsp 271,":s;#C7C7C7#FFFFFF`{p:8:Gamepad}",1377,%y+300
+	if %interface_kb_dual = 1 lsp 271,":s;#FFFFFF`{p:8:Gamepad}",1377,%y+300
 ~
 if %game_language != 2 jumpf
 	notif %interface_kb_dual = 0 lsp 270,":s;#C7C7C7#FFFFFF`{p:8:KB+Mouse}",1010,%y+300
 	if %interface_kb_dual = 0 lsp 270,":s;#FFFFFF`{p:8:KB+Mouse}",1010,%y+300 : vsp 100,0
-	notif %interface_kb_dual = 1 lsp 271,":s;#C7C7C7#FFFFFF`{p:8:DualShock}",1377,%y+300
-	if %interface_kb_dual = 1 lsp 271,":s;#FFFFFF`{p:8:DualShock}",1377,%y+300
+	notif %interface_kb_dual = 1 lsp 271,":s;#C7C7C7#FFFFFF`{p:8:Gamepad}",1377,%y+300
+	if %interface_kb_dual = 1 lsp 271,":s;#FFFFFF`{p:8:Gamepad}",1377,%y+300
 ~
 if %game_language != 3 jumpf
 	notif %interface_kb_dual = 0 lsp 270,":s;#C7C7C7#FFFFFF`{p:8:键盘鼠标}",1010,%y+300
 	if %interface_kb_dual = 0 lsp 270,":s;#FFFFFF`{p:8:键盘鼠标}",1010,%y+300 : vsp 100,0
-	notif %interface_kb_dual = 1 lsp 271,":s;#C7C7C7#FFFFFF`{p:8:DualShock}",1377,%y+300
-	if %interface_kb_dual = 1 lsp 271,":s;#FFFFFF`{p:8:DualShock}",1377,%y+300
+	notif %interface_kb_dual = 1 lsp 271,":s;#C7C7C7#FFFFFF`{p:8:Gamepad}",1377,%y+300
+	if %interface_kb_dual = 1 lsp 271,":s;#FFFFFF`{p:8:Gamepad}",1377,%y+300
 ~
 if %game_language != 4 jumpf
 	notif %interface_kb_dual = 0 lsp 270,":s;#C7C7C7#FFFFFF`{p:8:鍵盤滑鼠}",1010,%y+300
 	if %interface_kb_dual = 0 lsp 270,":s;#FFFFFF`{p:8:鍵盤滑鼠}",1010,%y+300 : vsp 100,0
-	notif %interface_kb_dual = 1 lsp 271,":s;#C7C7C7#FFFFFF`{p:8:DualShock}",1377,%y+300
-	if %interface_kb_dual = 1 lsp 271,":s;#FFFFFF`{p:8:DualShock}",1377,%y+300
+	notif %interface_kb_dual = 1 lsp 271,":s;#C7C7C7#FFFFFF`{p:8:Gamepad}",1377,%y+300
+	if %interface_kb_dual = 1 lsp 271,":s;#FFFFFF`{p:8:Gamepad}",1377,%y+300
 ~
 if %game_language != 5 jumpf
 	notif %interface_kb_dual = 0 lsp 270,":s;#C7C7C7#FFFFFF`{p:8:KB+Mouse}",1010,%y+300
 	if %interface_kb_dual = 0 lsp 270,":s;#FFFFFF`{p:8:KB+Mouse}",1010,%y+300 : vsp 100,0
-	notif %interface_kb_dual = 1 lsp 271,":s;#C7C7C7#FFFFFF`{p:8:DualShock}",1377,%y+300
-	if %interface_kb_dual = 1 lsp 271,":s;#FFFFFF`{p:8:DualShock}",1377,%y+300
+	notif %interface_kb_dual = 1 lsp 271,":s;#C7C7C7#FFFFFF`{p:8:Gamepad}",1377,%y+300
+	if %interface_kb_dual = 1 lsp 271,":s;#FFFFFF`{p:8:Gamepad}",1377,%y+300
 ~
 if %game_language != 6 jumpf
 	notif %interface_kb_dual = 0 lsp 270,":s;#C7C7C7#FFFFFF`{p:8:KB+Mouse}",1010,%y+300
 	if %interface_kb_dual = 0 lsp 270,":s;#FFFFFF`{p:8:KB+Mouse}",1010,%y+300 : vsp 100,0
-	notif %interface_kb_dual = 1 lsp 271,":s;#C7C7C7#FFFFFF`{p:8:DualShock}",1377,%y+300
-	if %interface_kb_dual = 1 lsp 271,":s;#FFFFFF`{p:8:DualShock}",1377,%y+300
+	notif %interface_kb_dual = 1 lsp 271,":s;#C7C7C7#FFFFFF`{p:8:Gamepad}",1377,%y+300
+	if %interface_kb_dual = 1 lsp 271,":s;#FFFFFF`{p:8:Gamepad}",1377,%y+300
 ~
+	;Right-align the two choices with the other values, by their rendered widths.
+	getspsize 271,%msg_tmp_w,%msg_tmp_h
+	amsp 271,1719-%msg_tmp_w,%y+300
+	getspsize 270,%msg_tmp_w2,%msg_tmp_h2
+	amsp 270,1719-%msg_tmp_w-%msg_tmp_w2-30,%y+300
 return
 
 
